@@ -1,0 +1,7 @@
+#EXTM3U
+#EXTINF:-1 group-title="Freie Filme",Big Buck Bunny (Blender Foundation, CC BY)
+https://storage.googleapis.com/shaka-demo-assets/bbb-dark-truths-hls/hls.m3u8
+#EXTINF:-1 group-title="Freie Filme",Sintel (Blender Foundation, CC BY)
+https://storage.googleapis.com/shaka-demo-assets/sintel/dash.mpd
+#EXTINF:-1 group-title="Freie Filme",Tears of Steel (Blender Foundation, CC BY)
+https://storage.googleapis.com/shaka-demo-assets/tos-ttml/dash.mpd
